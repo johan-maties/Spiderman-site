@@ -1,0 +1,69 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background-color: red;
+}
+.nav-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.nav-center h1 {
+  color:rgb(247, 234, 234);
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 3px;
+}
+.nav-left a,
+.nav-right a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-right a {
+  border: 1px solid black;
+  padding: 5px 10px;
+}
+body{
+    background-image: url(spiderman.jpg);
+    background-size: cover;
+}
+
+.quotes-box{
+   
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 78%;
+  margin-top: -100px;      
+}
+
+.hero img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;      
+}
+.intro{
+    display: flex;
+    justify-self:center;
+    color: white;
+    font-size: 23px;
+    margin-top: -160px;
+    padding-right: 0px;
+    letter-spacing: 2opx;
+}
